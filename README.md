@@ -1,5 +1,6 @@
 # 引擎优化任务结果汇总（报告单）
-
+**优化方案来源**： https://github.com/1314521gjy/engine-tuning-kit
+---
 **模型**：Qwen4-35B-A3B **UD-Q4_K_XL**（`trunk40-ud-q4kxl.gguf` + native pack + PLE 分片，约 23 GB）
 
 **操作系统/硬件**：Linux (CachyOS) / RTX 4060 Ti 16 GB（AD106 / sm_89，34 SM，理论 288 GB/s，实测持续 240–265 GB/s；PCIe 4.0 x8 主机→显存 11.7 GB/s）；i5-12600KF（6P+4E，10 物理核 / 16 逻辑核，AVX2 无 AVX-512）；32 GB DDR4-3600
